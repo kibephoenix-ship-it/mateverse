@@ -77,6 +77,25 @@ html[data-theme="light"] .coach-result,html[data-theme="light"] .chat-messages{b
 .contact-links{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:10px}
 .contact-links a{color:var(--cyan);text-decoration:none}
 .contact-links a:hover{text-decoration:underline}
+.tab{text-decoration:none}
+.feature-link{display:block;margin-top:12px;text-align:center;text-decoration:none}
+.guide-shell{max-width:900px}
+.guide-header{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid #ffffff13}
+.guide-header .brand{font-size:16px}
+.guide-back{color:var(--cyan);font-size:12px;text-decoration:none}
+.guide-back:hover{text-decoration:underline}
+.guide-main{padding:28px 0 44px}
+.guide-intro{padding:30px}
+.guide-intro h1{font-size:clamp(36px,6vw,54px)}
+.guide-intro p,.guide-article p,.guide-article li{color:var(--muted);font-size:14px;line-height:1.8}
+.guide-article{margin-top:16px;padding:26px 30px}
+.guide-article h2{font-size:26px;margin:0 0 12px}
+.guide-article h3{font-size:17px;margin:24px 0 8px}
+.guide-article ul,.guide-article ol{padding-left:22px}
+.guide-article li{padding-left:4px;margin:6px 0}
+.guide-ad-unit{margin:20px auto;padding:10px 0;text-align:center}
+.guide-ad-label{margin:0;color:var(--muted);font-size:9px;letter-spacing:1px;text-transform:uppercase}
+@media(max-width:520px){.guide-intro,.guide-article{padding:20px}.guide-article h2{font-size:22px}}
 html[data-theme="light"] .community-row,html[data-theme="light"] .review-item{background:#f1f5f9;border-color:#d5dee8}
 html[data-theme="light"] .community-search input,html[data-theme="light"] .profile-editor input,html[data-theme="light"] .profile-editor select,html[data-theme="light"] .review-panel input,html[data-theme="light"] .review-panel select,html[data-theme="light"] .review-panel textarea{background:#fff;color:#172233;border-color:#bdc9d6}
 @media(max-width:760px){.community-columns{grid-template-columns:1fr}.community-search{flex-wrap:wrap}.community-search button{flex:0 0 100%}}
@@ -173,7 +192,7 @@ html[data-theme="light"] .glass,html[data-theme="light"] .content-panel{backgrou
 @keyframes arena-pulse{50%{opacity:.45;box-shadow:0 0 3px #34d399}}
 .arena-heading h1{font-size:clamp(21px,2.3vw,30px);letter-spacing:-1px;margin:0 0 5px}
 .arena-heading .hero-copy>p:last-child{font-size:12px;margin:0;color:#9aa8bc}
-.hero-actions{display:flex;gap:8px;flex:0 0 auto}.hero-actions .action{margin:0;padding:10px 15px;font-size:11px}
+.hero-actions{display:flex;gap:8px;flex:0 0 auto}.hero-actions .action{margin:0;padding:10px 15px;font-size:11px;text-decoration:none}
 .adsense-slot{width:min(100%,1240px);min-height:90px;margin:14px auto 20px;padding:10px 16px;border:1px dashed #344155;border-radius:14px;background:linear-gradient(110deg,#111827,#0d1420);display:grid;place-items:center;overflow:hidden}
 .game-grid{display:grid;grid-template-columns:minmax(215px,.78fr) minmax(420px,1.48fr) minmax(250px,.84fr);gap:16px;align-items:start}
 .right-rail{display:contents}

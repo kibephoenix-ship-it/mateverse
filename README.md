@@ -17,6 +17,7 @@ MateVerse is a responsive chess web app with a futuristic gaming interface. This
 - Friend search and requests, saved connections, and live match challenges for friends who are online.
 - Editable profiles with uploaded avatars, public/friends-only visibility, Instagram/Facebook profile links and shareable rating cards.
 - Public guest or account website reviews with an average rating, plus help email and phone links in the footer.
+- A standalone chess-learning guide at `/learn.html`; AdSense code is limited to this editorial page and excluded from game, account and settings screens.
 - Persistent player profiles, online match records and an Elo-style rating leaderboard.
 - Online room chat, draw offers and resignation.
 - Local computer-game clocks: no clock, 3, 5, 10 or 15 minutes.
@@ -77,6 +78,7 @@ Deploy to a Node.js host that supports WebSockets and persistent disk storage.
 - Set `NODE_ENV=production` and configure HTTPS at the host.
 - Attach a persistent volume and set `DATA_DIR` to its mount path.
 - Both players open the same public URL. Private room codes and live matchmaking work through the same server process.
+- `public/ads.txt` is served at `/ads.txt`. Keep the publisher entry copied exactly from AdSense. The AdSense display unit (slot `7072069487`) is placed on `/learn.html` only; avoid enabling ads on game, account or settings screens. Request a site review manually in the AdSense Sites dashboard after the deployment is live.
 
 ## Important limitations — read before public launch
 
