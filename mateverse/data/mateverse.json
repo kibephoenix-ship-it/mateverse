@@ -1,0 +1,60 @@
+{
+  "users": {
+    "playerone": {
+      "username": "playerone",
+      "displayName": "Player One",
+      "salt": "9723598e80e69321d92d0c5bf0337384",
+      "hash": "f2598a369c642fdc0c28914dc6c9d734da2009510bb8108ff64fe929dd7d64ff62974ac7a9b2c161902fe1cdf4365d0a52e10e89c26e6efee1d6394d1c67445b",
+      "rating": 1200,
+      "games": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0
+    },
+    "playertwo": {
+      "username": "playertwo",
+      "displayName": "Player Two",
+      "salt": "2190a4e2052628b190996b8a044da559",
+      "hash": "152ea794818a97cda43a3bc8d8c75e2aac2f353de1831110052a33a7218e5b6c98dc862e8763653fc881457a5f430e362443c682a59a1cac4b98d8dc0f668cfe",
+      "rating": 1200,
+      "games": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0
+    },
+    "vicky01": {
+      "username": "vicky01",
+      "displayName": "vicky",
+      "salt": "7055a825e408b80236c7ca2d09807e06",
+      "hash": "d60c9c5c928a26e6839f29d5089a1b7b0c6a00cd4b2d28f3c7418790a2aa63a015ecf09e87f70b7f985ec57d7454e193bff2aaeb92564adfa71b5ad011e5d2df",
+      "rating": 1200,
+      "games": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0
+    },
+    "tester1": {
+      "username": "tester1",
+      "displayName": "Tester One",
+      "salt": "84405909d2c4f9e66022268ba9738a9b",
+      "hash": "ec9d83332d95958b24de6f1ef65083444197aa6a6fa87ccbfc4408579a41ac2d9c05c7b295e49d1c58b5fd8f5c9a25a2fd439c3eb838d24a8ca293e3ef58243b",
+      "rating": 1200,
+      "games": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0
+    },
+    "tester2": {
+      "username": "tester2",
+      "displayName": "Tester Two",
+      "salt": "5875978e95b2dec5f33d5c72d6f762b2",
+      "hash": "3b9ccddb160da3f0d0b5df0d0e0943b047aec52729c6bc1986fb78767a6c696e383d377db242f8b74ab28e124bc370d49c4023682b50e54d2cdf517909bac35c",
+      "rating": 1200,
+      "games": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0
+    }
+  },
+  "games": []
+}
