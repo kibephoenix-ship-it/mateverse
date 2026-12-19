@@ -246,7 +246,6 @@ app.post("/api/games/computer",authRequired,(req,res)=>{
 });
 const MAX_CHAT_LENGTH = 240;
 
-app.get("/ads.txt", (_req, res) => res.sendFile(path.join(__dirname, "ads.txt")));
 app.use(express.static(path.join(__dirname, "public")));
 app.get("/health", (_req, res) => res.json({ ok: true, service: "MateVerse" }));
 
